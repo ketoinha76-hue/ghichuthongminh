@@ -50,7 +50,7 @@ Hãy xuất kết quả dưới dạng JSON theo đúng schema được yêu c�
   Vui lòng viết toàn bộ nội dung bằng tiếng Việt, giọng điệu chuyên nghiệp, khách quan.`;
 
     const response = await ai.models.generateContent({
-      model: "gemini-2.5-flash",
+      model: "gemini-3.5-flash",
       contents: prompt,
       config: {
         responseMimeType: "application/json",
