@@ -1,0 +1,6 @@
+{
+  "name": "Smart Note App",
+  "description": "A smart note taking application with rich text editing, audio recording, real-time transcription, and automated AI analysis for meetings.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
